@@ -11,9 +11,9 @@ LaravelはMVC モデルを採用している。
 routes/web.phpに定義されます。
 
 
-`Route::get('foo', function () {
+Route::get('foo', function () {
     return 'Hello World';
-});`
+});
 
 URI(Uniform Resource Identifier)とクロージャ(無名関数）で定義されます。
 
