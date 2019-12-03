@@ -1,4 +1,4 @@
-![MVC-Web Application Framework](https://user-images.githubusercontent.com/21250406/70012150-ea752b80-15b6-11ea-887c-b0ec58354744.png))
+![MVC-Web Application Framework](https://user-images.githubusercontent.com/21250406/70012150-ea752b80-15b6-11ea-887c-b0ec58354744.png)
 
 LaravelはPHPで作成されたWEBアプリケーションフレームワークです。
 
