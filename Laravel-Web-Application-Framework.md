@@ -8,6 +8,15 @@ LaravelはMVC モデルを採用している。
 リクエストの内容（URL + HTTP メソッド）から、あらかじめ紐づけしておいたメソッドが特定される。
 紐づけというのは例えば「GET で /profile がリクエストされた時は ProfileController クラスの show メソッドを呼ぶ」という設定のこと。
 このリクエストの内容とメソッドの紐づけ設定を「ルーティング」と呼ぶ。
+routes/web.phpに定義されます。
+
+
+`Route::get('foo', function () {
+    return 'Hello World';
+});`
+
+URI(Uniform Resource Identifier)とクロージャ(無名関数）で定義されます。
+
 
 リクエスト URL ごとの処理が実行される前に認証チェックなどの共通処理が実行される。
 この処理はたいてい「ミドルウェア」と呼ばれる。
